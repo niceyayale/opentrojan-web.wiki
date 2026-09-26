@@ -16,6 +16,14 @@ Open-source security scanner for trojan and malware detection
 
 ## Technical Articles
 
+### [How to Choose and Run a Trojan Scanner on Linux](https://github.com/niceyayale/opentrojan-web/wiki/how-to-choose-and-run-a-trojan-scanner-on-linux)
+
+2026-09-26 | 
+
+[Read full article →](https://niceyayale.github.io/opentrojan-web/blog/how-to-choose-and-run-a-trojan-scanner-on-linux.html)
+
+---
+
 ### [Top 10 Essential Developer Tools Every Programmer Should Know in 2026](https://github.com/niceyayale/opentrojan-web/wiki/top-10-essential-developer-tools-every-programmer-should-kno)
 
 2026-07-25 | Discover the most powerful developer tools that boost productivity in 2026, from code editors to security scanners and documentation aggregators.
