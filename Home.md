@@ -16,7 +16,9 @@ Open-source security scanner for trojan and malware detection
 
 ## Guides & References
 
-*Coming soon.*
+- **[OpenTrojan - Security Scanner FAQ](FAQ)** — Find answers to common questions about OpenTrojan, its scanning capabilities, and how to use it for system sec
+- **[OpenTrojan - Security Scanner — Glossary](Glossary)** — This glossary defines essential terminology used by OpenTrojan, an open-source security scanner dedicated to d
+- **[OpenTrojan - Security Scanner — Tools & Use Cases](Tools)** — OpenTrojan 是一个面向个人和企业的[安全工具](/wiki/security-tools)，提供多种恶意软件检测与系统安全评估功能。本文档介绍其各类工具的使用场景和选择方法。
 
 ## Technical Articles
 
