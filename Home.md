@@ -4,7 +4,7 @@
 
 ## About
 
-Open-source security scanner for trojan and malware detection
+安全工具
 
 ## Features
 

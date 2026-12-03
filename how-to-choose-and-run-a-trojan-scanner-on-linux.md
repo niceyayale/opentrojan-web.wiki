@@ -233,7 +233,7 @@ Continuous, real-time file system scanning can introduce significant CPU and dis
 
 ## About OpenTrojan - Security Scanner
 
-Open-source security scanner for trojan and malware detection
+安全工具
 
 ## Links
 
